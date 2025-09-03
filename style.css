@@ -1,0 +1,103 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Red Hat Display;
+}
+.pattern {
+  width: 100%;
+}
+
+body {
+  background-color: hsl(225, 100%, 94%);
+}
+.card {
+  width: 26rem;
+  height: 40rem;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  text-align: center;
+  box-shadow: 2px 2px 2px hsl(225, 100%, 98%);
+}
+.hero-img {
+  width: 26rem;
+  border-radius: 20px 20px 0 0;
+}
+.Typography {
+  text-align: center;
+  margin-top: 2rem;
+}
+.Typography p {
+  margin-top: 1rem;
+  color: hsl(224, 23%, 55%);
+}
+.price-tag {
+  width: 20rem;
+  height: 5rem;
+  margin: 3rem;
+  background-color: hsl(225, 100%, 98%);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+}
+.price-plan {
+  font-weight: 600;
+  position: relative;
+  right: 10%;
+}
+span {
+  color: hsl(224, 23%, 55%);
+}
+a {
+  color: hsl(245, 75%, 52%);
+}
+a:hover {
+  opacity: 0.8;
+}
+button {
+  background-color: hsl(245, 75%, 52%);
+  color: white;
+  padding: 0.8rem 6rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  position: relative;
+  bottom: 3%;
+  box-shadow: 1px 3px 0px 1px hsl(225, 100%, 98%);
+}
+button:hover {
+  opacity: 0.8;
+}
+.cancel {
+  color: hsl(224, 23%, 55%);
+  font-weight: 600;
+}
+.cancel:hover {
+  color: black;
+  cursor: pointer;
+}
+
+@media (max-width: 450px) {
+  .card {
+    width: 20rem;
+    height: 37rem;
+  }
+  .hero-img {
+    width: 20rem;
+  }
+  .price-tag {
+    width: 17rem;
+    height: 5rem;
+    margin: 3rem;
+    position: relative;
+    right: 6%;
+  }
+  button {
+    padding: 0.8rem 4rem;
+  }
+}
